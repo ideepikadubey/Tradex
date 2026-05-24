@@ -1,24 +1,21 @@
 # Dependencies
 **/node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+node_modules/
 
 # Environment
 .env
 .env.local
+.env.*.local
 
 # Builds
 **/dist/
 **/build/
+.vite/
 
 # MongoDB
 backend/mongodb_data/
 
-# Uploads (optional - only if you don't want to track user images)
-# backend/uploads/
-
-# Logs and temp
+# Logs & Temp
 *.log
 *.lock
 WiredTiger*
@@ -27,3 +24,4 @@ WiredTiger*
 .DS_Store
 .vscode/
 .idea/
+frontend/Investment/.gitignore.bak
